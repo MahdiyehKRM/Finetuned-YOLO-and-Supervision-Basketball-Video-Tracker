@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/e9807907-31ac-4c21-ad1f-b51fe9b8ee1b
 
 ## How It Works
 
-1. **Detection**: Uses YOLOv5 models to find players and the ball in each frame
+1. **Detection**: Uses YOLOv5 models to find players and the ball in each frame.
 2. **Tracking**: Follows detected objects across frames with ByteTrack (via Supervision)
 3. **Team Assignment**: Groups players by uniform color
 4. **Ball Possession**: Determines which player controls the ball
